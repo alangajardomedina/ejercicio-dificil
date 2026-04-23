@@ -1,9 +1,9 @@
 # Ejercicio dificil
 total1 = 0
 print("=== CLIENTE 1 ===")
-pregunta = input("¿Quiere comida (si,no)?\n>")
+pregunta = input("¿Quiere comida (si,no)?\n>").strip().lower()
 if pregunta=="si":
-    tamanio = input("Elija tamaño(chico-$1500,mediano-$2500,grande-$3500)\n>")
+    tamanio = input("Elija tamaño(chico-$1500,mediano-$2500,grande-$3500)\n>").strip().lower()
     if tamanio=="chico":
         total1 += 1500
     elif tamanio=="mediano":
@@ -14,9 +14,9 @@ if pregunta=="si":
         total1 += 2500
         print("Advertencia: tamaño no reconocido, se cobra precio estándar.")
 
-pregunta = input("¿Quiere bebida (si,no)?\n>")
+pregunta = input("¿Quiere bebida (si,no)?\n>").strip().lower()
 if pregunta=="si":
-    temperatura = input("¿Fria o Caliente?\n>")
+    temperatura = input("¿Fria o Caliente?\n>").strip().lower()
     if temperatura=="fria":
         total1 += 800
     elif temperatura=="caliente":
@@ -29,9 +29,9 @@ print("Subtotal cliente 1:",total1)
 
 total2 = 0
 print("\n=== CLIENTE 2 ===")
-pregunta = input("¿Quiere comida (si,no)?\n>")
+pregunta = input("¿Quiere comida (si,no)?\n>").strip().lower()
 if pregunta=="si":
-    tamanio = input("Elija tamaño(chico-$1500,mediano-$2500,grande-$3500)\n>")
+    tamanio = input("Elija tamaño(chico-$1500,mediano-$2500,grande-$3500)\n>").strip().lower()
     if tamanio=="chico":
         total2 += 1500
     elif tamanio=="mediano":
@@ -42,9 +42,9 @@ if pregunta=="si":
         total2 += 2500
         print("Advertencia: tamaño no reconocido, se cobra precio estándar.")
 
-pregunta = input("¿Quiere bebida (si,no)?\n>")
+pregunta = input("¿Quiere bebida (si,no)?\n>").strip().lower()
 if pregunta=="si":
-    temperatura = input("¿Fria o Caliente?\n>")
+    temperatura = input("¿Fria o Caliente?\n>").strip().lower()
     if temperatura=="fria":
         total2 += 800
     elif temperatura=="caliente":
